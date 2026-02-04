@@ -1,0 +1,367 @@
+<mxfile host="65bd71144e">
+    <diagram id="ClassDiagram" name="ATM System Class Diagram">
+        <mxGraphModel dx="2669" dy="436" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1800" background="ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="user_class" value="" style="shape=rectangle;strokeColor=#0066CC;fillColor=#E6F2FF;rounded=1;arcSize=5;fontSize=13;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="-40" y="50" width="250" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="user_stereo" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 13px; font-style: normal; font-weight: 700; text-align: left;&quot;&gt;User&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" parent="user_class" vertex="1">
+                    <mxGeometry y="6.2727272727272725" width="250" height="18.818181818181817" as="geometry"/>
+                </mxCell>
+                <mxCell id="user_divider1" style="line;strokeWidth=1;strokeColor=#0066CC;fillColor=none;direction=south;" parent="user_class" vertex="1">
+                    <mxGeometry y="24.045454545454543" width="250" height="1.0454545454545454" as="geometry"/>
+                </mxCell>
+                <mxCell id="user_fields" value="- id: int&#xa;- fullName: String&#xa;- cardNumber: String&#xa;- username: String&#xa;- pin: String&#xa;- role: String" style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="user_class" vertex="1">
+                    <mxGeometry y="29.272727272727273" width="250" height="94.0909090909091" as="geometry"/>
+                </mxCell>
+                <mxCell id="user_divider2" style="line;strokeWidth=1;strokeColor=#0066CC;fillColor=none;direction=south;" parent="user_class" vertex="1">
+                    <mxGeometry y="125.45454545454545" width="250" height="1.0454545454545454" as="geometry"/>
+                </mxCell>
+                <mxCell id="user_methods" value="+ getId(): int&#xa;+ getFullName(): String&#xa;+ getCardNumber(): String&#xa;+ getUsername(): String&#xa;+ getPin(): String&#xa;+ getRole(): String&#xa;+ setters..." style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="user_class" vertex="1">
+                    <mxGeometry y="130.6818181818182" width="250" height="99.31818181818181" as="geometry"/>
+                </mxCell>
+                <mxCell id="account_class" value="" style="shape=rectangle;strokeColor=#0066CC;fillColor=#E6F2FF;rounded=1;arcSize=5;fontSize=13;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="310" y="50" width="250" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="account_stereo" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 13px; font-style: normal; font-weight: 700; text-align: left;&quot;&gt;Account&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" parent="account_class" vertex="1">
+                    <mxGeometry y="10" width="250" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="account_divider1" style="line;strokeWidth=1;strokeColor=#0066CC;fillColor=none;direction=south;" parent="account_class" vertex="1">
+                    <mxGeometry y="23" width="250" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="account_fields" value="- id: int&#xa;- user: User&#xa;- balance: double" style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="account_class" vertex="1">
+                    <mxGeometry y="60.5" width="250" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="account_divider2" style="line;strokeWidth=1;strokeColor=#0066CC;fillColor=none;direction=south;" parent="account_class" vertex="1">
+                    <mxGeometry y="90" width="250" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="account_methods" value="+ getId(): int&#xa;+ getUser(): User&#xa;+ setUser(User): void&#xa;+ getBalance(): double&#xa;+ setBalance(double): void&#xa;+ getAccountNumber(): String" style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="account_class" vertex="1">
+                    <mxGeometry y="130" width="250" height="125" as="geometry"/>
+                </mxCell>
+                <mxCell id="transaction_class" value="" style="shape=rectangle;strokeColor=#0066CC;fillColor=#E6F2FF;rounded=1;arcSize=5;fontSize=13;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="710" y="50" width="280" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="transaction_stereo" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 13px; font-style: normal; font-weight: 700; text-align: left;&quot;&gt;TransactionRecord&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" parent="transaction_class" vertex="1">
+                    <mxGeometry y="5" width="280" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="transaction_divider1" style="line;strokeWidth=1;strokeColor=#0066CC;fillColor=none;direction=south;" parent="transaction_class" vertex="1">
+                    <mxGeometry y="23" width="280" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="transaction_fields" value="- id: int&#xa;- account: Account&#xa;- type: String&#xa;- amount: double&#xa;- timestamp: LocalDateTime" style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="transaction_class" vertex="1">
+                    <mxGeometry y="24" width="280" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="transaction_divider2" style="line;strokeWidth=1;strokeColor:#0066CC;fillColor=none;direction=south;" parent="transaction_class" vertex="1">
+                    <mxGeometry y="110" width="280" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="transaction_methods" value="+ getId(): int&#xa;+ getAccount(): Account&#xa;+ setAccount(Account): void&#xa;+ getType(): String&#xa;+ setType(String): void&#xa;+ getAmount(): double&#xa;+ setAmount(double): void&#xa;+ getTimestamp(): LocalDateTime" style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="transaction_class" vertex="1">
+                    <mxGeometry y="104" width="280" height="116" as="geometry"/>
+                </mxCell>
+                <mxCell id="hardware_class" value="" style="shape=rectangle;strokeColor=#0066CC;fillColor=#E6F2FF;rounded=1;arcSize=5;fontSize=13;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="1020" y="33.5" width="300" height="291.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="hardware_stereo" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ATMHardware&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" parent="hardware_class" vertex="1">
+                    <mxGeometry y="5" width="300" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="hardware_divider1" style="line;strokeWidth=1;strokeColor:#0066CC;fillColor=none;direction=south;" parent="hardware_class" vertex="1">
+                    <mxGeometry y="23" width="300" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hardware_divider2" style="line;strokeWidth=1;strokeColor:#0066CC;fillColor=none;direction=south;" parent="hardware_class" vertex="1">
+                    <mxGeometry y="160" width="300" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hardware_fields" value="- id: int&#xa;- cash5: int&#xa;- cash10: int&#xa;- cash20: int&#xa;- cash50: int&#xa;- cash100: int&#xa;- inkLevel: int&#xa;- paperLevel: int&#xa;- hardwareVersion: String&#xa;- softwareVersion: String&#xa;- firmwareVersion: String" style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="hardware_class" vertex="1">
+                    <mxGeometry y="30" width="300" height="156" as="geometry"/>
+                </mxCell>
+                <mxCell id="hardware_methods" value="+ getTotalCashAmount(): double&#xa;+ canMakeDenominations(double): boolean&#xa;+ getMaxWithdrawable(): double&#xa;+ hasEnoughCash(double): boolean&#xa;+ canPrintReceipt(): boolean&#xa;+ getters/setters..." style="text;html=1;align=left;fontSize=11;fontFamily=Courier;overflow=hidden;" parent="hardware_class" vertex="1">
+                    <mxGeometry y="176.5" width="300" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="iuser_interface" value="" style="shape=rectangle;strokeColor=#009933;fillColor=#E6F7E6;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="350" width="240" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="iuser_divider" style="line;strokeWidth=1;strokeColor=#009933;fillColor=none;direction=south;" parent="iuser_interface" vertex="1">
+                    <mxGeometry y="21" width="240" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="iuser_methods" value="+ authenticate(String, String, String): User" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="iuser_interface" vertex="1">
+                    <mxGeometry y="26" width="240" height="84" as="geometry"/>
+                </mxCell>
+                <mxCell id="iuser_stereo" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 12px; font-style: normal; font-weight: 700; text-align: left;&quot;&gt;IUserService&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" parent="iuser_interface" vertex="1">
+                    <mxGeometry y="10" width="240" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="icustomer_interface" value="" style="shape=rectangle;strokeColor=#009933;fillColor=#E6F7E6;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="330" y="350" width="270" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="icustomer_stereo" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ICustomerService&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" parent="icustomer_interface" vertex="1">
+                    <mxGeometry y="5" width="270" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="icustomer_divider" style="line;strokeWidth=1;strokeColor=#009933;fillColor=none;direction=south;" parent="icustomer_interface" vertex="1">
+                    <mxGeometry y="21" width="270" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="icustomer_methods" value="+ checkBalance(int): void&#xa;+ deposit(int, double): void&#xa;+ withdraw(int, double): void&#xa;+ transfer(int, String, double): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="icustomer_interface" vertex="1">
+                    <mxGeometry y="26" width="270" height="114" as="geometry"/>
+                </mxCell>
+                <mxCell id="itechnician_interface" value="" style="shape=rectangle;strokeColor=#009933;fillColor=#E6F7E6;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="350" width="260" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="itechnician_stereo" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ITechnicianService&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" parent="itechnician_interface" vertex="1">
+                    <mxGeometry x="10" y="5" width="260" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="itechnician_divider" style="line;strokeWidth=1;strokeColor=#009933;fillColor=none;direction=south;" parent="itechnician_interface" vertex="1">
+                    <mxGeometry y="21" width="260" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="itechnician_methods" value="+ runDiagnostics(): void&#xa;+ viewTransactionLogs(): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="itechnician_interface" vertex="1">
+                    <mxGeometry y="26" width="260" height="84" as="geometry"/>
+                </mxCell>
+                <mxCell id="ihardware_interface" value="" style="shape=rectangle;strokeColor=#009933;fillColor=#E6F7E6;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="350" width="350" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="ihardware_stereo" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 12px; font-style: normal; font-weight: 700; text-align: left;&quot;&gt;IHardwareService&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" parent="ihardware_interface" vertex="1">
+                    <mxGeometry x="10" y="6" width="350" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="ihardware_divider" style="line;strokeWidth=1;strokeColor=#009933;fillColor=none;direction=south;" parent="ihardware_interface" vertex="1">
+                    <mxGeometry y="21" width="350" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ihardware_methods" value="+ getHardwareStatus(): ATMHardware&#xa;+ hasEnoughCash(double): boolean&#xa;+ canPrintReceipt(): boolean&#xa;+ consumeReceiptSupplies(): void&#xa;+ refillCash(...): void&#xa;+ isInkLow(): boolean&#xa;+ isPaperLow(): boolean&#xa;+ isCashLow(): boolean" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="ihardware_interface" vertex="1">
+                    <mxGeometry y="26" width="350" height="144" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth_class" value="" style="shape=rectangle;strokeColor=#FF6B6B;fillColor=#FFE0E0;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry y="550" width="280" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth_divider1" style="line;strokeWidth=1;strokeColor=#FF6B6B;fillColor=none;direction=south;" parent="auth_class" vertex="1">
+                    <mxGeometry y="30" width="240" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth_note" value="+ getInstance(): AuthenticationService&#xa;- instance: static" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="auth_class" vertex="1">
+                    <mxGeometry y="35" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth_divider2" style="line;strokeWidth=1;strokeColor=#FF6B6B;fillColor=none;direction=south;" parent="auth_class" vertex="1">
+                    <mxGeometry y="75" width="240" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth_methods" value="+ authenticate(String, String, String): User" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="auth_class" vertex="1">
+                    <mxGeometry y="80" width="240" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-15" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;AuthenticationService&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" vertex="1" parent="auth_class">
+                    <mxGeometry x="20" y="10" width="240" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="customer_class" value="" style="shape=rectangle;strokeColor=#FF6B6B;fillColor=#FFE0E0;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="550" width="280" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="customer_divider1" style="line;strokeWidth=1;strokeColor:#FF6B6B;fillColor=none;direction=south;" parent="customer_class" vertex="1">
+                    <mxGeometry y="30" width="280" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="customer_note" value="+ getInstance(): CustomerServiceImpl&#xa;- instance: static" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="customer_class" vertex="1">
+                    <mxGeometry y="35" width="280" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="customer_divider2" style="line;strokeWidth=1;strokeColor:#FF6B6B;fillColor=none;direction=south;" parent="customer_class" vertex="1">
+                    <mxGeometry y="70" width="280" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="customer_methods" value="+ checkBalance(int): void&#xa;+ deposit(int, double): void&#xa;+ withdraw(int, double): void&#xa;+ transfer(int, String, double): void&#xa;- process(int, double, String): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="customer_class" vertex="1">
+                    <mxGeometry y="75" width="280" height="125" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-18" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;CustomerServiceImpl&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" vertex="1" parent="customer_class">
+                    <mxGeometry x="10" y="10" width="240" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="technician_class" value="" style="shape=rectangle;strokeColor=#FF6B6B;fillColor=#FFE0E0;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="640" y="550" width="260" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="technician_divider1" style="line;strokeWidth=1;strokeColor:#FF6B6B;fillColor=none;direction=south;" parent="technician_class" vertex="1">
+                    <mxGeometry y="30" width="260" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="technician_note" value="+ getInstance(): TechnicianServiceImpl&#xa;- instance: static" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="technician_class" vertex="1">
+                    <mxGeometry y="35" width="260" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="technician_divider2" style="line;strokeWidth=1;strokeColor:#FF6B6B;fillColor=none;direction=south;" parent="technician_class" vertex="1">
+                    <mxGeometry y="70" width="260" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="technician_methods" value="+ runDiagnostics(): void&#xa;+ viewTransactionLogs(): void&#xa;+ refillCash(...): void&#xa;+ refillInk(int): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="technician_class" vertex="1">
+                    <mxGeometry y="75" width="260" height="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-17" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;TechnicianServiceImpl&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" vertex="1" parent="technician_class">
+                    <mxGeometry x="10" y="4" width="240" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="hwservice_class" value="" style="shape=rectangle;strokeColor=#FF6B6B;fillColor=#FFE0E0;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="550" width="350" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="hwservice_divider1" style="line;strokeWidth=1;strokeColor:#FF6B6B;fillColor=none;direction=south;" parent="hwservice_class" vertex="1">
+                    <mxGeometry y="30" width="350" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hwservice_note" value="+ getInstance(): HardwareServiceImpl&#xa;- instance: static" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="hwservice_class" vertex="1">
+                    <mxGeometry y="35" width="350" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="hwservice_divider2" style="line;strokeWidth=1;strokeColor:#FF6B6B;fillColor=none;direction=south;" parent="hwservice_class" vertex="1">
+                    <mxGeometry y="70" width="350" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hwservice_methods" value="+ getHardwareStatus(): ATMHardware&#xa;+ hasEnoughCash(double): boolean&#xa;+ canPrintReceipt(): boolean&#xa;+ consumeReceiptSupplies(): void&#xa;+ refillCash(...): void&#xa;+ isInkLow(): boolean&#xa;+ isPaperLow(): boolean&#xa;+ isCashLow(): boolean" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="hwservice_class" vertex="1">
+                    <mxGeometry y="75" width="350" height="145" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-21" value="" style="edgeStyle=none;html=1;" edge="1" parent="hwservice_class" source="kBnr_BAjf6KN1ATsxh7z-16" target="hwservice_note">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-16" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;HardwareServiceImpl&lt;/span&gt;" style="text;html=1;align=center;fontSize=9;fontColor=#009933;fontStyle=2" vertex="1" parent="hwservice_class">
+                    <mxGeometry x="55" y="14" width="240" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="controller_class" value="" style="shape=rectangle;strokeColor=#9966CC;fillColor=#F5E6FF;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="650" y="850" width="300" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="controller_divider1" style="line;strokeWidth=1;strokeColor=#9966CC;fillColor=none;direction=south;" parent="controller_class" vertex="1">
+                    <mxGeometry y="30" width="300" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="controller_fields" value="- userService: IUserService&#xa;- customerService: ICustomerService&#xa;- technicianService: ITechnicianService&#xa;- loggedInUser: User&#xa;- instance: static" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="controller_class" vertex="1">
+                    <mxGeometry y="35" width="300" height="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="controller_divider2" style="line;strokeWidth=1;strokeColor:#9966CC;fillColor=none;direction=south;" parent="controller_class" vertex="1">
+                    <mxGeometry y="110" width="300" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="controller_methods" value="+ getInstance(): ATMController&#xa;+ start(): void&#xa;+ promptAlarmContinue(): boolean&#xa;- handleLogin(String): void&#xa;- showMenuForRole(String): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="controller_class" vertex="1">
+                    <mxGeometry y="115" width="300" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-9" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ATMController&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" vertex="1" parent="controller_class">
+                    <mxGeometry x="25" y="12" width="250" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="receipt_class" value="" style="shape=rectangle;strokeColor=#FF9900;fillColor=#FFF4E6;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="1050" y="850" width="300" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="receipt_divider1" style="line;strokeWidth=1;strokeColor:#FF9900;fillColor=none;direction=south;" parent="receipt_class" vertex="1">
+                    <mxGeometry y="30" width="300" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="receipt_methods" value="+ printTransactionReceipt(...): void&#xa;+ printInsufficientCashNotice(...): void&#xa;+ printLowSuppliesAlarm(): void&#xa;+ printLowCashAlarm(): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="receipt_class" vertex="1">
+                    <mxGeometry y="35" width="300" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-10" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ReceiptService&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" vertex="1" parent="receipt_class">
+                    <mxGeometry x="20" y="12" width="250" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="hibernate_class" value="" style="shape=rectangle;strokeColor=#FF9900;fillColor=#FFF4E6;rounded=1;arcSize=5;fontSize=12;fontStyle=1;align=left;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="830" width="260" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="hibernate_divider1" style="line;strokeWidth=1;strokeColor:#FF9900;fillColor=none;direction=south;" parent="hibernate_class" vertex="1">
+                    <mxGeometry y="30" width="260" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hibernate_divider2" style="line;strokeWidth=1;strokeColor:#FF9900;fillColor=none;direction=south;" parent="hibernate_class" vertex="1">
+                    <mxGeometry y="60" width="260" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hibernate_methods" value="+ getSessionFactory(): SessionFactory&#xa;+ shutdown(): void" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="hibernate_class" vertex="1">
+                    <mxGeometry y="65" width="260" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-8" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;HibernateUtil&lt;/span&gt;" style="text;html=1;align=center;fontSize=10;fontColor=#0066CC;fontStyle=2" vertex="1" parent="hibernate_class">
+                    <mxGeometry y="10" width="250" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="hibernate_fields" value="- sessionFactory: static" style="text;html=1;align=left;fontSize=10;fontFamily=Courier;overflow=hidden;" parent="hibernate_class" vertex="1">
+                    <mxGeometry y="40" width="260" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_user_account_line" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=2;endArrow=crow;startArrow=dash;" parent="1" source="user_class" target="account_class" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="300" y="160" as="sourcePoint"/>
+                        <mxPoint x="350" y="160" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_user_account_label" value="1:N OWNS" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1" parent="rel_user_account_line" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="-10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_account_trans_line" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=2;endArrow=crow;startArrow=dash;" parent="1" source="account_class" target="transaction_class" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="600" y="160" as="sourcePoint"/>
+                        <mxPoint x="650" y="160" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_account_trans_label" value="1:N RECORDS" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=10;fontStyle=1" parent="rel_account_trans_line" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="-10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_auth_iuser" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#009933;strokeWidth=2;dashed=1;endArrow=openThin;" parent="1" source="auth_class" target="iuser_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_auth_iuser_label" value="implements" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=2" parent="real_auth_iuser" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_customer_icust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#009933;strokeWidth=2;dashed=1;endArrow=openThin;" parent="1" source="customer_class" target="icustomer_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_customer_icust_label" value="implements" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=2" parent="real_customer_icust" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_tech_itech" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#009933;strokeWidth=2;dashed=1;endArrow=openThin;" parent="1" source="technician_class" target="itechnician_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_tech_itech_label" value="implements" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=2" parent="real_tech_itech" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_hwsvc_ihw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#009933;strokeWidth=2;dashed=1;endArrow=openThin;" parent="1" source="hwservice_class" target="ihardware_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="real_hwsvc_ihw_label" value="implements" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=2" parent="real_hwsvc_ihw" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dep_ctrl_iuser" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;endArrow=open;" parent="1" source="controller_class" target="iuser_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="550" y="900"/>
+                            <mxPoint x="150" y="450"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dep_ctrl_icust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;endArrow=open;" parent="1" source="controller_class" target="icustomer_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="650" y="850"/>
+                            <mxPoint x="460" y="490"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dep_ctrl_itech" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;endArrow=open;exitX=0.931;exitY=0.977;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="icustomer_methods" target="itechnician_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="581" y="850"/>
+                            <mxPoint x="750" y="850"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="use_cust_hw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF6B6B;strokeWidth=2;endArrow=open;" parent="1" source="customer_class" target="ihardware_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="460" y="550"/>
+                            <mxPoint x="1100" y="520"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="use_cust_hw_label" value="uses" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=1" parent="use_cust_hw" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="-10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="use_tech_hw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF6B6B;strokeWidth=2;endArrow=open;" parent="1" source="technician_class" target="ihardware_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="770" y="550"/>
+                            <mxPoint x="1100" y="520"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="use_tech_hw_label" value="uses" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=1" parent="use_tech_hw" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="-10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="use_hwsvc_hw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF6B6B;strokeWidth=2;endArrow=open;" parent="1" source="hwservice_class" target="hardware_class" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1260" y="430"/>
+                            <mxPoint x="1260" y="430"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="use_hwsvc_hw_label" value="uses" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=9;fontStyle=1" parent="use_hwsvc_hw" vertex="1" connectable="0">
+                    <mxGeometry x="0.5" y="-10" relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dep_receipt_hw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FF9900;strokeWidth=1.5;dashed=1;endArrow=open;" parent="1" source="receipt_class" target="ihardware_interface" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1200" y="850"/>
+                            <mxPoint x="1200" y="520"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="kBnr_BAjf6KN1ATsxh7z-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=1.5;dashed=1;endArrow=open;entryX=0.588;entryY=1.007;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="controller_class" target="technician_methods">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="800" y="850" as="sourcePoint"/>
+                        <mxPoint x="800" y="460" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
